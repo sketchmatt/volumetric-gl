@@ -1,0 +1,23 @@
+{
+  "low": {
+    "label": "Low",
+    "steps": 32,
+    "maxDistance": 28,
+    "temporalBlend": 0.2,
+    "resolutionScale": 0.6
+  },
+  "medium": {
+    "label": "Medium",
+    "steps": 64,
+    "maxDistance": 36,
+    "temporalBlend": 0.12,
+    "resolutionScale": 0.75
+  },
+  "high": {
+    "label": "High",
+    "steps": 96,
+    "maxDistance": 44,
+    "temporalBlend": 0.08,
+    "resolutionScale": 1.0
+  }
+}
